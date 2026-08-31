@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #03000a;
+    color: #f3e8ff;
+  }
+
+  
+  /* Modern custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: #03000a;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: #190d30;
+    border-radius: 9999px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: #a855f7;
+  }
+
+  /* Custom text selection styling */
+  ::selection {
+    background: rgba(168, 85, 247, 0.35);
+    color: #ffffff;
+  }
+
+  /* Hide default cursor on desktop when custom cursor is active */
+  @media (min-width: 1024px) {
+    .custom-cursor-active, 
+    .custom-cursor-active * {
+      cursor: none !important;
+    }
+  }
+}
+
+@layer components {
+  /* Premium Glassmorphism Card base */
+  .glass-card {
+    background: rgba(10, 5, 24, 0.45);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(168, 85, 247, 0.08);
+  }
+  
+  .glass-card-hover {
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+  }
+  
+  .glass-card-hover:hover {
+    background: rgba(15, 7, 36, 0.6);
+    border-color: rgba(168, 85, 247, 0.3);
+    box-shadow: 0 10px 30px -10px rgba(168, 85, 247, 0.25);
+    transform: translateY(-4px);
+  }
+}
+
+@layer utilities {
+  /* Futuristic Gradient Text */
+  .text-gradient-white {
+    background: linear-gradient(135deg, #ffffff 40%, #c084fc 80%, #a855f7 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .text-gradient-purple {
+    background: linear-gradient(135deg, #e9d5ff 0%, #a855f7 50%, #6366f1 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  /* Glow styles */
+  .glow-shadow-purple {
+    box-shadow: 0 0 25px rgba(168, 85, 247, 0.25);
+  }
+
+  .glow-text-purple {
+    text-shadow: 0 0 10px rgba(168, 85, 247, 0.5), 0 0 20px rgba(168, 85, 247, 0.2);
+  }
+
+  /* Font Bindings */
+  .font-outfit {
+    font-family: 'Outfit', sans-serif;
+  }
+  
+  .font-space {
+    font-family: 'Space Grotesk', sans-serif;
+  }
+
+}
