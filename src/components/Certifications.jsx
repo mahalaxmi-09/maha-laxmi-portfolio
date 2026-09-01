@@ -73,7 +73,7 @@ export default function Certifications() {
                 <div className="relative overflow-hidden rounded-2xl border border-purple-500/10 mb-4 bg-black/40 aspect-[4/3] flex items-center justify-center">
                   <img 
                     src={certImage} 
-                    alt="Certificate of Selection Preview" 
+                    alt="Certificate of Internship Preview" 
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-all duration-300">
@@ -95,8 +95,9 @@ export default function Certifications() {
                     AI Web Development Internship — InAmigos Foundation
                   </h3>
                   <div className="flex flex-col space-y-1 text-xs text-purple-200/50 font-light font-sans mt-2">
-                    <span>Issued through: <strong className="text-purple-300 font-semibold">Internshala</strong></span>
-                    <span>Selection Date: <strong className="text-purple-300 font-semibold">June 01, 2026</strong></span>
+                    <span>Organization: <strong className="text-purple-300 font-semibold">InAmigos Foundation</strong></span>
+                    <span>Duration: <strong className="text-purple-300 font-semibold">09 June 2026 – 23 June 2026</strong></span>
+                    <span>Issue Date: <strong className="text-purple-300 font-semibold">07/07/2026</strong></span>
                   </div>
                 </div>
 
@@ -165,7 +166,7 @@ export default function Certifications() {
             {/* Modal Header */}
             <div className="flex justify-between items-center px-6 py-4 bg-zinc-900/50 border-b border-white/5">
               <div className="text-left">
-                <h4 className="font-outfit font-extrabold text-white text-base">Certificate of Selection</h4>
+                <h4 className="font-outfit font-extrabold text-white text-base">Certificate of Internship</h4>
                 <p className="text-xs text-purple-400 font-space">AI Web Development Internship — InAmigos Foundation</p>
               </div>
               <button 
@@ -183,14 +184,14 @@ export default function Certifications() {
             <div className="p-4 flex items-center justify-center bg-black/40 overflow-y-auto">
               <img 
                 src={certImage} 
-                alt="AI Web Development Internship Certificate of Selection" 
+                alt="AI Web Development Certificate of Internship" 
                 className="w-full h-auto max-h-[65vh] object-contain rounded-lg"
               />
             </div>
             
             {/* Modal Footer */}
             <div className="px-6 py-4 bg-zinc-900/50 border-t border-white/5 text-center text-xs text-purple-200/50 font-sans">
-              Issued through Internshala • Date of Certification: June 01, 2026
+              InAmigos Foundation • Duration: 09 June 2026 – 23 June 2026 • Issue Date: 07/07/2026
             </div>
           </div>
         </div>

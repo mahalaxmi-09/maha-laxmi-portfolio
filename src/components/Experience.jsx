@@ -78,7 +78,7 @@ export default function Experience() {
                 <div className="flex items-center space-x-2 bg-purple-500/10 border border-purple-500/20 px-4 py-1.5 rounded-full w-fit">
                   <Calendar className="text-purple-400 w-4 h-4" />
                   <span className="text-xs font-semibold tracking-wider text-purple-300 uppercase font-space">
-                    June 01, 2026
+                    09 June 2026 – 23 June 2026
                   </span>
                 </div>
               </div>
